@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    {% block header %}
+    {% endblock header %}
+</head>
+<body>
+    <nav>
+        <a href="/">홈</a> | <a href="/products">상품목록</a> | <a href="/qna">Q&A</a>
+    </nav>
+
+    <hr>
+
+    <div>
+        {% block contents %}
+        {% endblock contents %}
+    </div>
+
+    <div style="color: gray;">
+        {% block explain_contents %}
+        {% endblock explain_contents %}
+    </div>
+
+    <hr>
+    <footer>
+        <p>© 2026 HOHOMART Project Team</p>
+    </footer>
+</body>
+</html>

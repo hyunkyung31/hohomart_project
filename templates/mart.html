@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+
+{% block contents %}
+<div class="container">
+    <h2> 호호마트 상품 리스트</h2>
+    
+    <table border="1" style="width: 100%; text-align: center; border-collapse: collapse;">
+        <thead style="background-color: #f2f2f2;">
+            <tr>
+                <th>상품코드</th>
+                <th>상품명</th>
+                <th>가격</th>
+                <th>카테고리</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for p in products %}
+            <tr>
+                <td>{{ p[0] }}</td>
+                <td>{{ p[1] }}</td>
+                <td>{{ p[2] }}원</td> <td>{{ p[3] }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+{% endblock contents %}

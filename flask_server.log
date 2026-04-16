@@ -1,0 +1,261 @@
+[2026-04-16 16:44:01,081] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.25:5000
+[2026-04-16 16:44:01,082] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2026-04-16 16:44:01,098] INFO in _internal:  * Restarting with watchdog (windowsapi)
+[2026-04-16 16:44:01,485] WARNING in _internal:  * Debugger is active!
+[2026-04-16 16:44:01,487] INFO in _internal:  * Debugger PIN: 110-258-928
+[2026-04-16 16:48:00,193] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 16:48:00,202] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 16:48:00,202] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 16:48:00,401] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 16:48:00,402] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 16:48:01,132] INFO in _internal:  * Restarting with watchdog (windowsapi)
+[2026-04-16 16:48:01,541] WARNING in _internal:  * Debugger is active!
+[2026-04-16 16:48:01,545] INFO in _internal:  * Debugger PIN: 110-258-928
+[2026-04-16 16:48:13,961] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5050
+ * Running on http://192.168.0.25:5050
+[2026-04-16 16:48:13,962] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2026-04-16 16:48:13,972] INFO in _internal:  * Restarting with watchdog (windowsapi)
+[2026-04-16 16:48:14,349] WARNING in _internal:  * Debugger is active!
+[2026-04-16 16:48:14,352] INFO in _internal:  * Debugger PIN: 110-258-928
+[2026-04-16 16:49:07,243] INFO in flask_server: 성공 logged in successfully
+[2026-04-16 16:49:07,243] INFO in flask_server: [GET] /
+[2026-04-16 16:49:07,264] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 16:49:07] "[35m[1mGET / HTTP/1.1[0m" 500 -
+[2026-04-16 16:49:07,310] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 16:49:07] "GET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+[2026-04-16 16:49:07,311] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 16:49:07] "GET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+[2026-04-16 16:49:07,339] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 16:49:07] "GET /?__debugger__=yes&cmd=resource&f=console.png&s=uqiv9uR0P7adDLOga82u HTTP/1.1" 200 -
+[2026-04-16 16:49:07,370] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 16:49:07] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+[2026-04-16 16:52:14,103] INFO in flask_server: 성공 logged in successfully
+[2026-04-16 16:52:14,104] INFO in flask_server: [GET] /
+[2026-04-16 16:52:14,111] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 16:52:14] "GET / HTTP/1.1" 200 -
+[2026-04-16 16:52:14,155] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 16:52:14] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+[2026-04-16 16:53:38,921] INFO in flask_server: 성공 logged in successfully
+[2026-04-16 16:53:38,922] INFO in flask_server: [GET] /
+[2026-04-16 16:53:38,925] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 16:53:38] "GET / HTTP/1.1" 200 -
+[2026-04-16 16:53:48,643] INFO in flask_server: 성공 logged in successfully
+[2026-04-16 16:53:48,643] INFO in flask_server: [GET] /
+[2026-04-16 16:53:48,649] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 16:53:48] "GET / HTTP/1.1" 200 -
+[2026-04-16 16:55:33,484] INFO in flask_server: 성공 logged in successfully
+[2026-04-16 16:55:33,485] INFO in flask_server: [GET] /
+[2026-04-16 16:55:33,488] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 16:55:33] "GET / HTTP/1.1" 200 -
+[2026-04-16 16:55:36,674] INFO in flask_server: 성공 logged in successfully
+[2026-04-16 16:55:36,674] INFO in flask_server: [GET] /
+[2026-04-16 16:55:36,675] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 16:55:36] "GET / HTTP/1.1" 200 -
+[2026-04-16 16:55:37,256] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 16:55:37] "[33mGET /products HTTP/1.1[0m" 404 -
+[2026-04-16 16:55:38,824] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 16:55:38] "[33mGET /qna HTTP/1.1[0m" 404 -
+[2026-04-16 16:56:44,338] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 16:56:44,346] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 16:56:44,347] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 16:56:44,390] INFO in _internal:  * Restarting with watchdog (windowsapi)
+[2026-04-16 16:56:44,811] WARNING in _internal:  * Debugger is active!
+[2026-04-16 16:56:44,814] INFO in _internal:  * Debugger PIN: 110-258-928
+[2026-04-16 16:56:53,661] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 16:56:53,670] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 16:56:53,881] INFO in _internal:  * Restarting with watchdog (windowsapi)
+[2026-04-16 16:56:54,269] WARNING in _internal:  * Debugger is active!
+[2026-04-16 16:56:54,272] INFO in _internal:  * Debugger PIN: 110-258-928
+[2026-04-16 16:57:15,677] ERROR in flask_server: 조회 중 에러 발생 :mart.html
+[2026-04-16 16:57:15,678] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 16:57:15] "GET /view_products HTTP/1.1" 200 -
+[2026-04-16 16:58:00,582] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 16:58:00,583] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 16:58:00,583] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 16:58:00,691] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 16:58:00,692] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 16:58:00,693] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 16:58:01,510] INFO in _internal:  * Restarting with watchdog (windowsapi)
+[2026-04-16 16:58:01,885] WARNING in _internal:  * Debugger is active!
+[2026-04-16 16:58:01,889] INFO in _internal:  * Debugger PIN: 110-258-928
+[2026-04-16 16:58:02,709] INFO in flask_server: 성공 logged in successfully
+[2026-04-16 16:58:02,709] INFO in flask_server: [GET] /
+[2026-04-16 16:58:02,717] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 16:58:02] "GET / HTTP/1.1" 200 -
+[2026-04-16 16:58:11,824] ERROR in flask_server: 조회 중 에러 발생 :(2003, "Can't connect to MySQL server on '12.16.0.7229' ([Errno 11001] getaddrinfo failed)")
+[2026-04-16 16:58:11,825] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 16:58:11] "GET /view_products HTTP/1.1" 200 -
+[2026-04-16 16:58:30,751] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 16:58:30,752] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 16:58:30,752] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 16:58:31,009] INFO in _internal:  * Restarting with watchdog (windowsapi)
+[2026-04-16 16:58:31,386] WARNING in _internal:  * Debugger is active!
+[2026-04-16 16:58:31,389] INFO in _internal:  * Debugger PIN: 110-258-928
+[2026-04-16 16:58:43,724] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 16:58:43,733] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 16:58:44,472] INFO in _internal:  * Restarting with watchdog (windowsapi)
+[2026-04-16 16:58:44,843] WARNING in _internal:  * Debugger is active!
+[2026-04-16 16:58:44,846] INFO in _internal:  * Debugger PIN: 110-258-928
+[2026-04-16 16:58:49,685] ERROR in flask_server: 조회 중 에러 발생 :mart.html
+[2026-04-16 16:58:49,688] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 16:58:49] "GET /view_products HTTP/1.1" 200 -
+[2026-04-16 16:58:49,709] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 16:58:49] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+[2026-04-16 16:59:02,809] INFO in flask_server: 성공 logged in successfully
+[2026-04-16 16:59:02,810] INFO in flask_server: [GET] /
+[2026-04-16 16:59:02,816] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 16:59:02] "GET / HTTP/1.1" 200 -
+[2026-04-16 16:59:12,798] ERROR in flask_server: 조회 중 에러 발생 :mart.html
+[2026-04-16 16:59:12,798] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 16:59:12] "GET /view_products HTTP/1.1" 200 -
+[2026-04-16 17:17:19,817] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:17:19,827] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:17:19,925] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:17:19,925] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:17:20,416] INFO in _internal:  * Restarting with watchdog (windowsapi)
+[2026-04-16 17:17:20,842] WARNING in _internal:  * Debugger is active!
+[2026-04-16 17:17:20,845] INFO in _internal:  * Debugger PIN: 110-258-928
+[2026-04-16 17:17:34,786] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:17:34,787] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:17:34,927] INFO in _internal:  * Restarting with watchdog (windowsapi)
+[2026-04-16 17:17:35,290] WARNING in _internal:  * Debugger is active!
+[2026-04-16 17:17:35,292] INFO in _internal:  * Debugger PIN: 110-258-928
+[2026-04-16 17:17:53,383] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5050
+ * Running on http://192.168.0.25:5050
+[2026-04-16 17:17:53,383] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2026-04-16 17:17:53,393] INFO in _internal:  * Restarting with watchdog (windowsapi)
+[2026-04-16 17:17:53,750] WARNING in _internal:  * Debugger is active!
+[2026-04-16 17:17:53,753] INFO in _internal:  * Debugger PIN: 110-258-928
+[2026-04-16 17:17:55,354] INFO in flask_server: 성공 logged in successfully
+[2026-04-16 17:17:55,354] INFO in flask_server: [GET] /
+[2026-04-16 17:17:55,361] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:17:55] "GET / HTTP/1.1" 200 -
+[2026-04-16 17:17:57,595] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:17:57] "[33mGET /products HTTP/1.1[0m" 404 -
+[2026-04-16 17:18:02,297] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:18:02] "[33mGET /products HTTP/1.1[0m" 404 -
+[2026-04-16 17:18:03,933] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:18:03] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2026-04-16 17:18:25,201] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:18:25,202] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:18:25,202] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:18:25,875] INFO in _internal:  * Restarting with watchdog (windowsapi)
+[2026-04-16 17:18:26,245] WARNING in _internal:  * Debugger is active!
+[2026-04-16 17:18:26,248] INFO in _internal:  * Debugger PIN: 110-258-928
+[2026-04-16 17:18:29,039] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:18:29] "[33mGET /products HTTP/1.1[0m" 404 -
+[2026-04-16 17:18:29,075] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:18:29] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2026-04-16 17:18:30,239] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:18:30] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2026-04-16 17:18:30,251] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:18:30] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2026-04-16 17:18:40,649] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:18:40] "GET /view_products HTTP/1.1" 200 -
+[2026-04-16 17:18:40,663] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:18:40] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2026-04-16 17:18:49,448] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:18:49] "GET /view_products HTTP/1.1" 200 -
+[2026-04-16 17:18:49,466] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:18:49] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2026-04-16 17:18:53,303] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:18:53,312] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:18:53,313] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:18:53,355] INFO in _internal:  * Restarting with watchdog (windowsapi)
+[2026-04-16 17:18:53,730] WARNING in _internal:  * Debugger is active!
+[2026-04-16 17:18:53,733] INFO in _internal:  * Debugger PIN: 110-258-928
+[2026-04-16 17:19:08,986] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:19:08,986] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:19:09,827] INFO in _internal:  * Restarting with watchdog (windowsapi)
+[2026-04-16 17:19:10,219] WARNING in _internal:  * Debugger is active!
+[2026-04-16 17:19:10,222] INFO in _internal:  * Debugger PIN: 110-258-928
+[2026-04-16 17:19:28,648] ERROR in flask_server: 조회 중 에러 발생 :No filter named 'fontify'.
+[2026-04-16 17:19:28,649] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:19:28] "GET /view_products HTTP/1.1" 200 -
+[2026-04-16 17:19:28,665] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:19:28] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2026-04-16 17:19:30,301] ERROR in flask_server: 조회 중 에러 발생 :No filter named 'fontify'.
+[2026-04-16 17:19:30,301] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:19:30] "GET /view_products HTTP/1.1" 200 -
+[2026-04-16 17:19:30,321] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:19:30] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2026-04-16 17:19:30,325] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:19:30] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+[2026-04-16 17:19:30,745] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:19:30] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2026-04-16 17:19:30,750] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:19:30] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2026-04-16 17:19:35,590] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:19:35,591] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:19:35,591] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:19:36,339] INFO in _internal:  * Restarting with watchdog (windowsapi)
+[2026-04-16 17:19:36,715] WARNING in _internal:  * Debugger is active!
+[2026-04-16 17:19:36,718] INFO in _internal:  * Debugger PIN: 110-258-928
+[2026-04-16 17:19:41,691] ERROR in flask_server: 조회 중 에러 발생 :No filter named 'fontify'.
+[2026-04-16 17:19:41,692] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:19:41] "GET /view_products HTTP/1.1" 200 -
+[2026-04-16 17:19:41,710] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:19:41] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2026-04-16 17:19:43,283] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:19:43] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2026-04-16 17:19:43,286] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:19:43] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2026-04-16 17:19:45,162] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:19:45] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2026-04-16 17:19:45,167] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:19:45] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2026-04-16 17:20:46,565] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:20:46] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2026-04-16 17:20:46,587] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:20:46] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2026-04-16 17:20:51,518] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:20:51] "GET /view_products HTTP/1.1" 200 -
+[2026-04-16 17:20:51,531] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:20:51] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2026-04-16 17:21:09,198] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:21:09] "GET /view_products HTTP/1.1" 200 -
+[2026-04-16 17:21:09,216] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:21:09] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+[2026-04-16 17:21:56,258] INFO in flask_server: 성공 logged in successfully
+[2026-04-16 17:21:56,258] INFO in flask_server: [GET] /
+[2026-04-16 17:21:56,262] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:21:56] "GET / HTTP/1.1" 200 -
+[2026-04-16 17:22:21,249] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:22:21] "[33mGET /products HTTP/1.1[0m" 404 -
+[2026-04-16 17:22:23,067] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:22:23] "[33mGET /qna HTTP/1.1[0m" 404 -
+[2026-04-16 17:24:19,971] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:24:19,979] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:24:19,979] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:24:20,579] INFO in _internal:  * Restarting with watchdog (windowsapi)
+[2026-04-16 17:24:20,957] WARNING in _internal:  * Debugger is active!
+[2026-04-16 17:24:20,960] INFO in _internal:  * Debugger PIN: 110-258-928
+[2026-04-16 17:24:24,587] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:24:24,587] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:24:25,021] INFO in _internal:  * Restarting with watchdog (windowsapi)
+[2026-04-16 17:24:25,369] WARNING in _internal:  * Debugger is active!
+[2026-04-16 17:24:25,372] INFO in _internal:  * Debugger PIN: 110-258-928
+[2026-04-16 17:27:33,973] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:27:33,981] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:27:33,982] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:27:34,809] INFO in _internal:  * Restarting with watchdog (windowsapi)
+[2026-04-16 17:27:35,178] WARNING in _internal:  * Debugger is active!
+[2026-04-16 17:27:35,181] INFO in _internal:  * Debugger PIN: 110-258-928
+[2026-04-16 17:27:39,057] INFO in flask_server: 성공 logged in successfully
+[2026-04-16 17:27:39,058] INFO in flask_server: [GET] /
+[2026-04-16 17:27:39,066] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:27:39] "GET / HTTP/1.1" 200 -
+[2026-04-16 17:27:42,613] INFO in flask_server: 성공 logged in successfully
+[2026-04-16 17:27:42,613] INFO in flask_server: [GET] /
+[2026-04-16 17:27:42,614] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:27:42] "GET / HTTP/1.1" 200 -
+[2026-04-16 17:27:42,630] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:27:42] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+[2026-04-16 17:27:43,619] INFO in flask_server: 성공 logged in successfully
+[2026-04-16 17:27:43,619] INFO in flask_server: [GET] /
+[2026-04-16 17:27:43,620] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:27:43] "GET / HTTP/1.1" 200 -
+[2026-04-16 17:28:41,746] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:28:41,755] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:28:41,756] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:28:41,970] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:28:41,971] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:28:41,972] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:28:42,411] INFO in _internal:  * Restarting with watchdog (windowsapi)
+[2026-04-16 17:28:42,765] WARNING in _internal:  * Debugger is active!
+[2026-04-16 17:28:42,768] INFO in _internal:  * Debugger PIN: 110-258-928
+[2026-04-16 17:29:02,612] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.25:5000
+[2026-04-16 17:29:02,612] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2026-04-16 17:29:02,621] INFO in _internal:  * Restarting with watchdog (windowsapi)
+[2026-04-16 17:29:02,985] WARNING in _internal:  * Debugger is active!
+[2026-04-16 17:29:02,988] INFO in _internal:  * Debugger PIN: 110-258-928
+[2026-04-16 17:29:04,588] INFO in flask_server: 성공 logged in successfully
+[2026-04-16 17:29:04,589] INFO in flask_server: [GET] /
+[2026-04-16 17:29:04,596] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:29:04] "GET / HTTP/1.1" 200 -
+[2026-04-16 17:29:04,614] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:29:04] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+[2026-04-16 17:29:06,170] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:29:06] "[33mGET /products HTTP/1.1[0m" 404 -
+[2026-04-16 17:29:07,538] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:29:07] "[33mGET /qna HTTP/1.1[0m" 404 -
+[2026-04-16 17:30:45,358] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:30:45,367] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:30:45,367] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:30:46,379] INFO in _internal:  * Restarting with watchdog (windowsapi)
+[2026-04-16 17:30:46,749] WARNING in _internal:  * Debugger is active!
+[2026-04-16 17:30:46,752] INFO in _internal:  * Debugger PIN: 110-258-928
+[2026-04-16 17:30:49,280] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:30:49,289] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:30:49,290] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:30:49,815] INFO in _internal:  * Restarting with watchdog (windowsapi)
+[2026-04-16 17:30:50,180] WARNING in _internal:  * Debugger is active!
+[2026-04-16 17:30:50,183] INFO in _internal:  * Debugger PIN: 110-258-928
+[2026-04-16 17:30:56,691] INFO in flask_server: 성공 logged in successfully
+[2026-04-16 17:30:56,691] INFO in flask_server: [GET] /
+[2026-04-16 17:30:56,698] INFO in _internal: 127.0.0.1 - - [16/Apr/2026 17:30:56] "GET / HTTP/1.1" 200 -
+[2026-04-16 17:31:25,498] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:31:25,507] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:31:25,507] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:31:26,327] INFO in _internal:  * Restarting with watchdog (windowsapi)
+[2026-04-16 17:31:26,711] WARNING in _internal:  * Debugger is active!
+[2026-04-16 17:31:26,714] INFO in _internal:  * Debugger PIN: 110-258-928
+[2026-04-16 17:31:28,206] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:31:28,215] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:31:28,215] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:31:28,773] INFO in _internal:  * Restarting with watchdog (windowsapi)
+[2026-04-16 17:31:29,159] WARNING in _internal:  * Debugger is active!
+[2026-04-16 17:31:29,162] INFO in _internal:  * Debugger PIN: 110-258-928
+[2026-04-16 17:32:29,139] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:32:29,140] INFO in _internal:  * Detected change in 'C:\\hohomart\\flask_server.py', reloading
+[2026-04-16 17:32:29,362] INFO in _internal:  * Restarting with watchdog (windowsapi)
+[2026-04-16 17:32:29,749] WARNING in _internal:  * Debugger is active!
+[2026-04-16 17:32:29,752] INFO in _internal:  * Debugger PIN: 110-258-928
